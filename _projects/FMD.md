@@ -11,6 +11,6 @@ For our fluid mechanical dissection, my group took apart a pneumatic sander, a s
 
 <iframe width="100%" height="450" src="https://www.youtube.com/embed/SEAerhGdj9Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-![Labeled Sander]({{ '/assets/images/fmd1.jpg' | relative_url }}){: width="100" }
-![Sander with Streamlines]({{ '/assets/images/fmd3.jpg' | relative_url }}){: width="100" }
-![Sander Trigger]({{ '/assets/images/fmd2.jpg' | relative_url }}){: width="100" }
+![Labeled Sander]({{ '/assets/images/fmd1.jpg' | relative_url }}){: width="300" }
+![Sander with Streamlines]({{ '/assets/images/fmd3.jpg' | relative_url }}){: width="300" }
+![Sander Trigger]({{ '/assets/images/fmd2.jpg' | relative_url }}){: width="300" }
