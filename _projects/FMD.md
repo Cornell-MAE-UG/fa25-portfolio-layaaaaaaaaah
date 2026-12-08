@@ -1,3 +1,4 @@
+---
 layout: project
 title: Fluid Mechanical Dissection
 description: Dissection of a pneumatic sander handle
@@ -8,7 +9,7 @@ For our fluid mechanical dissection, my group took apart a pneumatic sander, a s
 
 **My section:** the streamlines in the sander handle loop and the components of it. Compressed air goes through the inlet and throttle valve into a rotary vane motor. There, the pressure acting on the vanes creates torque that spins the rotor, and the drive assembly passes that motion to the sanding pad.
 
-<iframe width="100%" height="450" src="https://youtu.be/SEAerhGdj9Y" frameborder="0" allowfullscreen></iframe>
+<iframe width="100%" height="450" src="youtube.com/embed/SEAerhGdj9Y?si=7FEa3-bQBO5LaXvu" frameborder="0" allowfullscreen></iframe>
 
 ![Labeled Sander]({{ '/assets/images/fmd1.jpg' | relative_url }})
 
