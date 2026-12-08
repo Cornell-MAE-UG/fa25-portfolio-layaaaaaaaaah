@@ -1,0 +1,18 @@
+---
+layout: project
+title: GARC USV System Dynamical Breakdown
+description: System dynamics final project
+technologies: MatLab
+image: /assets/images/SLF_Trap_Diagram.jpeg
+---
+
+Final Project for MAE3260
+
+<iframe 
+  src="{{ '/assets/MAE3260_FinalGroupWork_Report.pdf#toolbar=0&navpanes=0&scrollbar=0' | relative_url }}" 
+  width="100%" 
+  height="800px"
+  style="border:none;">
+</iframe>
+
+The simulation code can be found here: [Github Repository with Simulation](https://github.com/Chris-Guillen/USV-sim). 
