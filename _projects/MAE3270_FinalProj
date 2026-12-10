@@ -1,0 +1,16 @@
+---
+layout: project
+title: Material of Mechanical Engineering Final Project
+description: Mechanical Design Project
+technologies: CAD, Ansys
+image: /assets/images/SLF_Trap_Diagram.jpeg
+---
+
+Final project report for MAE3270
+
+<iframe 
+  src="{{ '/assets/MAE3270FinalReport.pdf#toolbar=0&navpanes=0&scrollbar=0' | relative_url }}" 
+  width="100%" 
+  height="800px"
+  style="border:none;">
+</iframe>
